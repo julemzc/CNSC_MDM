@@ -1,0 +1,8 @@
+.ipynb_checkpoints/ 
+.venv/ 
+__pycache__/
+BackupMDM/ 
+logs/ 
+*.pkl 
+Thumbs.db 
+.DS_Store
